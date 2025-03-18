@@ -1,4 +1,4 @@
-# DCAN-II 6767 LIN Module
+# DCAN-II 4020 LIN Module
 This module is part of the DCAN-II System, is ideal to simulate master/slave devices on 8 independent channels simultaneously.
 
 ## Features
