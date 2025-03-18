@@ -3,7 +3,7 @@ This module is part of the DCAN-II System, is ideal to simulate master/slave dev
 
 ## Features
 - 8 independent channels.
-- Up to .
+- Up to 1.25Mhz.
 - Voltage range: 0-3.3V.
 - USB plug-and-play.
 - Can be powered thru 12V adapter or external supply.
