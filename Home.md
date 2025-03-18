@@ -56,8 +56,6 @@ Serial port must have basic serial configuration, follow below configuration:
 
 ## Commanding Manual
 
-Dracma offers software solutions to control DCAN module such as LabVIEW and DLL files and DCommands as low level serial messages.
-
 ### DCommands
 
 DCommands are low level command that can be send thru serial port, follow the Serial Port Configuration section to configurate the serial port.
