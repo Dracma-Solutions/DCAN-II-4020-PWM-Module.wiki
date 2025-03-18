@@ -15,19 +15,18 @@ This module is part of the DCAN-II System, is ideal to simulate master/slave dev
 
 | Pin  | Description |
 | ------------- | ------------- |
-| 1  | LIN1  |
-| 2  | LIN2  |
-| 3  | LIN3  |
-| 4  | LIN4  |
-| 5  | LIN5  |
-| 6  | LIN6  |
-| 7  | LIN7  |
-| 8  | LIN8  |
+| 1  | PWM1  |
+| 2  | PWM2  |
+| 3  | PWM3  |
+| 4  | PWM4  |
+| 5  | PWM5  |
+| 6  | PWM6  |
+| 7  | PWM7  |
+| 8  | PWM8  |
 | 17  | GND  |
 | 18  | GND  |
-| 19  | GND  |
-| 20  | GND  |
-| 21  | VBATT  |
+| 19  | 5V  |
+| 20  | 5V   |
 
 **NOTE!** Power supply for DCAN device must be 9V-16V and could be plugged in therminal block A (next to jack plug) **DO NOT** plug power supply in the therminal block B (next to LEDs).
 
